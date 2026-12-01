@@ -1,6 +1,6 @@
 /* Questionário de agendamento em modal.
    Abre ao clicar em qualquer [data-agendar]; no fim monta a mensagem com as respostas e abre o WhatsApp.
-   Sem JavaScript, os botões continuam funcionando como link direto para o WhatsApp (href). */
+   Os links dos CTAs apontam para #agendar, inclusive quando abertos em outra aba. */
 (function () {
   var dialog = document.getElementById('agendar');
   if (!dialog) return;
